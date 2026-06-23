@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鸭嘴兽过河大冒险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div class="gameUI">
+            <div class="score">金币: <span id="score">0</span></div>
+            <div class="lives">生命: <span id="lives">3</span></div>
+            <div class="level">关卡: <span id="level">1</span></div>
+        </div>
+        <div class="startScreen" id="startScreen">
+            <h1>🦆 鸭嘴兽过河大冒险</h1>
+            <p>使用 ↑ ↓ ← → 或 WASD 控制鸭嘴兽移动</p>
+            <p>躲避障碍物，收集金币，安全到达对岸！</p>
+            <button id="startBtn">开始游戏</button>
+        </div>
+        <div class="gameOverScreen" id="gameOverScreen">
+            <h1>游戏结束</h1>
+            <p>最终金币: <span id="finalScore">0</span></p>
+            <button id="restartBtn">重新开始</button>
+        </div>
+        <div class="levelCompleteScreen" id="levelCompleteScreen">
+            <h1>🎉 关卡通过！</h1>
+            <p>本关金币: <span id="levelScore">0</span></p>
+            <button id="nextLevelBtn">下一关</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
